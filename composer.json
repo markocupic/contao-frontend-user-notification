@@ -25,7 +25,6 @@
         "php": "^8.2",
         "contao/core-bundle": "^5.3 || ^6.0",
         "doctrine/dbal": "^3.6 || ^4.0",
-        "markocupic/contao-component-vue-js": "^3.3",
         "ramsey/uuid": "^3.0 || ^4.0",
         "symfony/asset": "^6.4 || ^7.0 || ^8.0",
         "symfony/config": "^6.4 || ^7.0 || ^8.0",
@@ -37,6 +36,7 @@
         "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0",
         "symfony/routing": "^6.4 || ^7.0 || ^8.0",
         "symfony/security-bundle": "^6.4 || ^7.0 || ^8.0",
+        "symfony/yaml": "^6.4 || ^7.0 || ^8.0",
         "twig/twig": "^3.8"
     },
     "require-dev": {
@@ -60,9 +60,7 @@
         "allow-plugins": {
             "contao-components/installer": false,
             "contao/manager-plugin": false,
-            "php-http/discovery": false,
-            "contao-community-alliance/composer-plugin": true,
-            "dealerdirect/phpcodesniffer-composer-installer": true
+            "php-http/discovery": false
         }
     },
     "extra": {

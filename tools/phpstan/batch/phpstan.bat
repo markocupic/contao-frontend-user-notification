@@ -6,4 +6,4 @@ cd..
 cd..
 cd..
 cd..
-php -d memory_limit=-1 vendor/bin/phpstan analyse vendor/markocupic/contao-frontend-user-notification/src vendor/markocupic/contao-frontend-user-notification/src
+php -d memory_limit=-1 vendor/bin/phpstan analyse vendor/markocupic/contao-frontend-user-notification/src vendor/markocupic/contao-frontend-user-notification/tests
